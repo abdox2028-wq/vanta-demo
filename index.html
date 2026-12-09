@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VANTA | الإصدار الأول — CONCRETE SILENCE</title>
+  <meta name="description" content="VANTA — الإصدار الأول: CONCRETE SILENCE. تشكيلة Streetwear أحادية اللون بخامات ثقيلة وقصّات محتشمة.">
+  <meta name="theme-color" content="#0A0A0A">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://abdox2028-wq.github.io/vanta-demo/">
+
+  <!-- Open Graph & Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://abdox2028-wq.github.io/vanta-demo/">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="VANTA | DROP 01 — CONCRETE SILENCE">
+  <meta property="og:description" content="Architectural monochrome streetwear crafted in structured fleece, combed cotton, and matte technical fabrics.">
+  <meta property="og:image" content="https://abdox2028-wq.github.io/vanta-demo/images/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Structured Data (Accurate Brand Metadata Only — Zero Fake Reviews/Inventory) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "VANTA",
+    "url": "https://abdox2028-wq.github.io/vanta-demo/",
+    "description": "Architectural monochrome streetwear house — DROP 01: CONCRETE SILENCE."
+  }
+  </script>
+
+  <!-- Google Fonts: Readex Pro (AR), Oswald (EN Display), Plus Jakarta Sans (EN Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Readex+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a id="skip-link" href="#top" class="skip-link">الانتقال إلى المحتوى الرئيسي</a>
+
+  <!-- Sticky Navigation & Logo -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" aria-label="VANTA Home">
+        <span class="brand-wordmark">VANTA</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="#arrivals" data-nav-key="arrivals">وصل حديثاً</a>
+        <div class="nav-mega-wrap">
+          <a href="#collection" id="mega-trigger" data-nav-key="collection" aria-haspopup="true" aria-expanded="false">الأقسام</a>
+          <div id="mega-menu" class="mega-menu" role="region" aria-label="Categories Mega Menu">
+            <div id="mega-grid" class="mega-grid"></div>
+          </div>
+        </div>
+        <a href="#products" data-nav-key="products">الكتالوج</a>
+        <a href="#looks" data-nav-key="looks">أكمل الإطلالة</a>
+        <a href="#lookbook" data-nav-key="lookbook">اللوك بوك</a>
+        <a href="#faq" data-nav-key="faq">الأسئلة الشائعة</a>
+        <a href="#story" data-nav-key="story">قصة البراند</a>
+      </nav>
+
+      <div class="header-right">
+        <button type="button" id="wishlist-open-btn" class="icon-action-btn" aria-label="Wishlist">
+          <span aria-hidden="true">&#9825;</span>
+          <span id="wishlist-count-badge" class="icon-badge" data-count="0"></span>
+        </button>
+        <button type="button" id="bag-open-btn" class="icon-action-btn" aria-label="Inquiry Bag">
+          <span aria-hidden="true">&#128717;</span>
+          <span id="bag-count-badge" class="icon-badge" data-count="0"></span>
+        </button>
+        <button type="button" id="lang-btn" class="lang-btn" aria-label="Switch to English">EN</button>
+        <a id="header-cta" href="https://wa.me/201123813905?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B1%D9%8A%D9%82%20VANTA%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D8%A9%20DROP%2001%20%E2%80%94%20CONCRETE%20SILENCE." target="_blank" rel="noopener noreferrer" class="btn btn-dark header-cta" data-wa-general>اطلب عبر واتساب</a>
+        <button
+          type="button"
+          id="menu-btn"
+          class="menu-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+    <a href="#arrivals" class="drawer-link" data-nav-key="arrivals">وصل حديثاً</a>
+    <a href="#collection" class="drawer-link" data-nav-key="collection">الأقسام</a>
+    <a href="#products" class="drawer-link" data-nav-key="products">الكتالوج</a>
+    <a href="#looks" class="drawer-link" data-nav-key="looks">أكمل الإطلالة</a>
+    <a href="#lookbook" class="drawer-link" data-nav-key="lookbook">اللوك بوك</a>
+    <a href="#faq" class="drawer-link" data-nav-key="faq">الأسئلة الشائعة</a>
+    <a href="#story" class="drawer-link" data-nav-key="story">قصة البراند</a>
+    <div class="drawer-footer">
+      <a id="mobile-cta" href="https://wa.me/201123813905?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B1%D9%8A%D9%82%20VANTA%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D8%A9%20DROP%2001%20%E2%80%94%20CONCRETE%20SILENCE." target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-full" data-wa-general>اطلب عبر واتساب</a>
+      <p id="drawer-note" class="drawer-note">VANTA — DROP 01: CONCRETE SILENCE. ملابس Streetwear أحادية اللون بخامات ثقيلة.</p>
+    </div>
+  </nav>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-media">
+        <picture>
+          <source srcset="images/hero.webp" type="image/webp">
+          <img src="images/hero.jpg" alt="VANTA DROP 01 — CONCRETE SILENCE" width="1600" height="900" fetchpriority="high">
+        </picture>
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <span class="hero-season"><span class="eyebrow-dot"></span> <span id="hero-season">شتاء 2026 · الإصدار الأول — CONCRETE SILENCE</span></span>
+        <h1 id="hero-title" class="display-title hero-title">تصميم هادئ. خامات ثقيلة.</h1>
+        <p id="hero-copy" class="hero-copy">
+          قصّات Streetwear واسعة ومحتشمة عبر 6 أقسام رئيسية بخامات فليس ثقيلة وقطن ممشط وأقمشة تقنية مطفية.
+        </p>
+        <div class="hero-actions">
+          <a id="hero-cta-primary" href="#products" class="btn btn-light">تصفّح الإصدار الأول</a>
+          <a id="hero-cta-secondary" href="https://wa.me/201123813905?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B1%D9%8A%D9%82%20VANTA%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D8%A9%20DROP%2001%20%E2%80%94%20CONCRETE%20SILENCE." target="_blank" rel="noopener noreferrer" class="btn btn-outline-light" data-wa-general>اطلب عبر واتساب</a>
+        </div>
+        <p id="hero-meta" class="hero-meta">VANTA · الإصدار الأول — CONCRETE SILENCE · 18 قطعة</p>
+      </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section id="arrivals" class="section section-surface">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> <span id="arr-eyebrow">وصل حديثاً · الإصدار الأول</span></span>
+          <h2 id="arr-heading" class="display-title section-heading">أحدث قطع الإصدار</h2>
+          <p id="arr-sub" class="section-sub">أربع قطع أساسية من DROP 01 — CONCRETE SILENCE. اضغط على أي قطعة للمعاينة السريعة.</p>
+        </div>
+        <div id="arrivals-grid" class="arrivals-grid reveal"></div>
+      </div>
+    </section>
+
+    <!-- Featured Collection (6 Categories) -->
+    <section id="collection" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> <span id="col-eyebrow">المجموعات المميزة · 6 أقسام</span></span>
+          <h2 id="col-heading" class="display-title section-heading">تصفّح حسب القسم</h2>
+          <p id="col-sub" class="section-sub">اختر أي قسم من الأقسام الستة بالأسفل لتصفية الكتالوج مباشرة.</p>
+        </div>
+        <div id="collection-grid" class="collection-grid reveal"></div>
+      </div>
+    </section>
+
+    <!-- Full 18-Product Catalog -->
+    <section id="products" class="section section-surface">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> <span id="cat-eyebrow">الإصدار الأول — CONCRETE SILENCE</span></span>
+          <h2 id="cat-heading" class="display-title section-heading">الكتالوج الكامل</h2>
+          <p id="cat-sub" class="section-sub">فلتر حسب القسم أو المقاس أو السعر، قارن بين القطع، احفظ المفضلة، وتواصل مباشرة عبر واتساب.</p>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="filter-bar" role="group" aria-label="Filter products by category">
+            <button type="button" id="filter-all" class="filter-btn is-active" data-category="all" aria-pressed="true">الكل (18)</button>
+            <button type="button" id="filter-hoodies" class="filter-btn" data-category="hoodies" aria-pressed="false">هوديز (3)</button>
+            <button type="button" id="filter-tees" class="filter-btn" data-category="tees" aria-pressed="false">تيشيرتات (3)</button>
+            <button type="button" id="filter-sweatpants" class="filter-btn" data-category="sweatpants" aria-pressed="false">سويت بانتس (3)</button>
+            <button type="button" id="filter-pants" class="filter-btn" data-category="pants" aria-pressed="false">بناطيل وكارجو (3)</button>
+            <button type="button" id="filter-outerwear" class="filter-btn" data-category="outerwear" aria-pressed="false">جواكت (3)</button>
+            <button type="button" id="filter-accessories" class="filter-btn" data-category="accessories" aria-pressed="false">إكسسوارات (3)</button>
+          </div>
+
+          <div class="catalog-toolbar">
+            <div class="search-wrap">
+              <input type="search" id="product-search" class="search-input" autocomplete="off" placeholder="ابحث عن هودي، كارجو، خامة، أو لون..." aria-label="البحث في كتالوج الإصدار الأول">
+              <div id="search-autocomplete" class="search-autocomplete" role="listbox" aria-label="Search suggestions"></div>
+              <button type="button" id="search-clear-btn" class="search-clear-btn">مسح</button>
+            </div>
+            <div class="filter-selects-row">
+              <select id="color-filter" class="sort-select" aria-label="Filter by color">
+                <option value="all">كل الألوان</option>
+              </select>
+              <select id="size-filter" class="sort-select" aria-label="Filter by size">
+                <option value="all">كل المقاسات</option>
+                <option value="S">S</option>
+                <option value="M">M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+                <option value="XXL">XXL</option>
+                <option value="OS">OS</option>
+              </select>
+              <select id="price-filter" class="sort-select" aria-label="Filter by price">
+                <option value="all">كل الأسعار</option>
+                <option value="under-1000">أقل من 1,000 ج.م</option>
+                <option value="1000-2000">1,000 – 2,000 ج.م</option>
+                <option value="over-2000">أكثر من 2,000 ج.م</option>
+              </select>
+            </div>
+            <select id="product-sort" class="sort-select" aria-label="ترتيب المنتجات">
+              <option value="default">الترتيب: الافتراضي</option>
+              <option value="newest">الترتيب: الأحدث</option>
+              <option value="low-high">السعر: من الأقل للأعلى</option>
+              <option value="high-low">السعر: من الأعلى للأقل</option>
+              <option value="alpha">الاسم: أ – ي</option>
+            </select>
+          </div>
+
+          <div id="active-filters-bar" class="active-filters-bar"></div>
+
+          <div class="catalog-meta-row">
+            <span id="catalog-count-status" aria-live="polite">عرض 18 من أصل 18 قطعة</span>
+            <button type="button" id="open-size-guide-inline" class="size-guide-trigger">دليل المقاسات</button>
+          </div>
+        </div>
+
+        <div id="products-grid" class="products-grid"></div>
+      </div>
+    </section>
+
+    <!-- Recently Viewed (Auto-hidden when empty) -->
+    <section id="recent-section" class="section recent-section" hidden>
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> <span id="recent-eyebrow">شاهدتها مؤخراً</span></span>
+          <h2 id="recent-heading" class="display-title section-heading">القطع التي تصفّحتها مؤخراً</h2>
+        </div>
+        <div id="recent-grid" class="recent-grid"></div>
+      </div>
+    </section>
+
+    <!-- Complete the Fit -->
+    <section id="looks" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> <span id="looks-eyebrow">أكمل الإطلالة</span></span>
+          <h2 id="looks-heading" class="display-title section-heading">إطلالات متناسقة من الكتالوج</h2>
+          <p id="looks-sub" class="section-sub">تنسيقات Streetwear جاهزة مختارة مباشرة من قطع الإصدار الأول.</p>
+        </div>
+        <div id="looks-grid" class="looks-grid reveal"></div>
+      </div>
+    </section>
+
+    <!-- Brand Philosophy Section -->
+    <section id="story" class="section section-dark">
+      <div class="container">
+        <div class="story-grid reveal">
+          <div class="story-media">
+            <picture>
+              <source srcset="images/story-editorial.webp" type="image/webp">
+              <img src="images/story-editorial.jpg" alt="VANTA editorial portrait" width="900" height="1200" loading="lazy">
+            </picture>
+          </div>
+          <div class="story-content">
+            <span class="eyebrow"><span class="eyebrow-dot"></span> <span id="story-eyebrow">فلسفة البراند</span></span>
+            <h2 id="story-heading" class="display-title section-heading">بساطة التصميم وقوة الخامة.</h2>
+            <p id="story-lead" class="story-lead">تعتمد VANTA على الهدوء البصري: ألوان أحادية، قصّات واسعة ومحتشمة، وتفاصيل مدروسة بدون أي تعقيد.</p>
+            <p id="story-text" class="story-text">مستوحاة من الخامات الخرسانية والخطوط المعمارية الهادئة، تركز تشكيلة DROP 01 على توازن القصة وثبات الانسدال وجودة التقفيل للارتداء اليومي.</p>
+            <div class="story-pillars">
+              <div>
+                <div class="pillar-num">06</div>
+                <div id="pillar-1" class="pillar-label">أقسام رئيسية</div>
+              </div>
+              <div>
+                <div class="pillar-num">18</div>
+                <div id="pillar-2" class="pillar-label">قطعة في الإصدار</div>
+              </div>
+              <div>
+                <div class="pillar-num">01</div>
+                <div id="pillar-3" class="pillar-label">هوية أحادية</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Fashion Lookbook — Single-Image Carousel -->
+    <section id="lookbook" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> <span id="lb-eyebrow">اللوك بوك</span></span>
+          <h2 id="lb-heading" class="display-title section-heading">دراسة بصرية — CONCRETE SILENCE</h2>
+          <p id="lb-sub" class="section-sub">استعرض صورة واحدة في كل مرة. اسحب لليمين أو اليسار، أو اضغط على الصورة لفتحها بملء الشاشة.</p>
+        </div>
+
+        <div id="lookbook-carousel" class="lb-carousel reveal" role="region" aria-roledescription="carousel" aria-label="VANTA Lookbook">
+          <div id="lb-stage" class="lb-stage">
+            <button type="button" id="lb-prev" class="lb-arrow lb-arrow-prev" aria-label="Previous look">&lsaquo;</button>
+            <button type="button" id="lb-open-fullscreen" class="lb-slide-btn" aria-label="Open current look in fullscreen">
+              <picture id="lb-picture">
+                <source srcset="images/hero.webp" type="image/webp">
+                <img id="lb-img" src="images/hero.jpg" alt="VANTA Lookbook" width="1600" height="900" loading="lazy">
+              </picture>
+            </button>
+            <button type="button" id="lb-next" class="lb-arrow lb-arrow-next" aria-label="Next look">&rsaquo;</button>
+            <div class="lb-caption-bar">
+              <span id="lb-caption" class="lb-caption-text"></span>
+              <span id="lb-counter" class="lb-counter">1 / 8</span>
+            </div>
+          </div>
+          <div id="lb-dots" class="lb-dots" role="tablist" aria-label="Lookbook slides"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seasonal Campaign Banner -->
+    <section class="campaign-banner">
+      <div class="campaign-media">
+        <picture>
+          <source srcset="images/campaign-wide.webp" type="image/webp">
+          <img src="images/campaign-wide.jpg" alt="VANTA DROP 01 campaign banner" width="1600" height="900" loading="lazy">
+        </picture>
+      </div>
+      <div class="campaign-scrim" aria-hidden="true"></div>
+      <div class="container campaign-inner reveal">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> <span id="camp-eyebrow">الحملة الموسمية</span></span>
+        <h2 id="camp-title" class="display-title campaign-title">أزياء أحادية هادئة لشوارع المدينة</h2>
+        <p id="camp-desc" class="campaign-desc">قصّات متوازنة ودرجات رمادية وداكنة مصممة للتنسيق اليومي بسهولة وأناقة غير متكلفة.</p>
+        <div class="hero-actions">
+          <a id="camp-cta-primary" href="#products" class="btn btn-accent">تصفّح الكتالوج الكامل</a>
+          <a id="camp-cta-secondary" href="https://wa.me/201123813905?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B1%D9%8A%D9%82%20VANTA%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D8%A9%20DROP%2001%20%E2%80%94%20CONCRETE%20SILENCE." target="_blank" rel="noopener noreferrer" class="btn btn-outline-light" data-wa-general>تواصل عبر واتساب</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Design Principles / Fabric & Construction -->
+    <section id="quality" class="section section-surface">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> <span id="qual-eyebrow">مبادئ التصميم</span></span>
+          <h2 id="qual-heading" class="display-title section-heading">الخامات، القصة والتقفيل</h2>
+          <p id="qual-sub" class="section-sub">المعايير الأساسية التي تحكم تصميم كل قطعة ضمن الإصدار الأول.</p>
+        </div>
+
+        <div class="quality-grid reveal">
+          <article class="quality-card">
+            <h3 id="spec-1-title" class="display-title quality-title">01 · اختيار الخامات</h3>
+            <p id="spec-1-desc" class="quality-desc"></p>
+          </article>
+
+          <article class="quality-card">
+            <h3 id="spec-2-title" class="display-title quality-title">02 · القصة والأبعاد</h3>
+            <p id="spec-2-desc" class="quality-desc"></p>
+          </article>
+
+          <article class="quality-card">
+            <h3 id="spec-3-title" class="display-title quality-title">03 · جودة التقفيل</h3>
+            <p id="spec-3-desc" class="quality-desc"></p>
+          </article>
+
+          <article class="quality-card">
+            <h3 id="spec-4-title" class="display-title quality-title">04 · الألوان والتشطيب</h3>
+            <p id="spec-4-desc" class="quality-desc"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> <span id="faq-eyebrow">الأسئلة الشائعة</span></span>
+          <h2 id="faq-heading" class="display-title section-heading">المقاسات، الخامات والطلب</h2>
+        </div>
+        <div id="faq-list" class="faq-list reveal"></div>
+      </div>
+    </section>
+
+    <!-- Direct Contact & Explore Section (Clean Replacement for Old Newsletter) -->
+    <section id="contact" class="section section-surface">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div>
+            <span class="eyebrow"><span class="eyebrow-dot"></span> <span id="contact-eyebrow">تواصل مباشر</span></span>
+            <h2 id="contact-heading" class="display-title section-heading">هل لديك استفسار حول المقاسات أو الإصدار الأول؟</h2>
+            <p id="contact-sub" class="section-sub">تواصل مع فريق VANTA مباشرة عبر واتساب (01123813905) أو تابع تصفّح الكتالوج الكامل.</p>
+          </div>
+          <div class="contact-box-actions">
+            <a id="contact-wa-btn" href="https://wa.me/201123813905?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B1%D9%8A%D9%82%20VANTA%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D8%A9%20DROP%2001%20%E2%80%94%20CONCRETE%20SILENCE." target="_blank" rel="noopener noreferrer" class="btn btn-accent" data-wa-general>تواصل عبر واتساب</a>
+            <a id="contact-browse-btn" href="#products" class="btn btn-outline-light">تصفّح الكتالوج</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (Zero Fake Social Links) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="#top" class="brand-mark">
+            <span class="brand-wordmark">VANTA</span>
+          </a>
+          <p id="footer-copy" class="footer-copy">
+            <strong>VANTA</strong> — الإصدار الأول: CONCRETE SILENCE. ملابس Streetwear أحادية اللون بخامات ثقيلة.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 id="footer-nav-heading">أقسام المتجر</h3>
+          <ul class="footer-links">
+            <li><a href="#arrivals" data-nav-key="arrivals">وصل حديثاً</a></li>
+            <li><a href="#collection" data-nav-key="collection">الأقسام</a></li>
+            <li><a href="#products" data-nav-key="products">الكتالوج</a></li>
+            <li><a href="#looks" data-nav-key="looks">أكمل الإطلالة</a></li>
+            <li><a href="#lookbook" data-nav-key="lookbook">اللوك بوك</a></li>
+            <li><a href="#faq" data-nav-key="faq">الأسئلة الشائعة</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 id="footer-agency-heading">التواصل والروابط</h3>
+          <ul class="footer-links">
+            <li><a id="footer-order-link" href="https://wa.me/201123813905?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B1%D9%8A%D9%82%20VANTA%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D8%A9%20DROP%2001%20%E2%80%94%20CONCRETE%20SILENCE." target="_blank" rel="noopener noreferrer" data-wa-general>واتساب: 01123813905</a></li>
+            <li><a href="#products" id="footer-sg-link">دليل المقاسات</a></li>
+            <li><a id="footer-agency-link" href="https://abdox2028-wq.github.io/obsidian-agency/" target="_blank" rel="noopener noreferrer">من تطوير Obsidian Agency</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span id="footer-bottom-left">VANTA · DROP 01 — CONCRETE SILENCE</span>
+        <span id="footer-bottom-right">من تطوير Obsidian Agency</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Compare Bar -->
+  <div id="compare-bar" class="compare-bar" role="region" aria-label="Compare products">
+    <span id="compare-bar-text" style="font-size:0.82rem;font-weight:700;"></span>
+    <div style="display:flex;gap:8px;">
+      <button type="button" id="compare-open-btn" class="btn btn-accent btn-sm">قارن الآن</button>
+      <button type="button" id="compare-clear-btn" class="btn btn-outline-light btn-sm">مسح</button>
+    </div>
+  </div>
+
+  <!-- Toast Notification & Back to Top -->
+  <div id="vanta-toast" class="vanta-toast" role="status" aria-live="polite"></div>
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">&uarr;</button>
+
+  <!-- Quick View / Product Details Modal -->
+  <div id="detail-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="detail-modal-title">
+    <div id="detail-modal-content" class="detail-dialog"></div>
+  </div>
+
+  <!-- Wishlist Modal -->
+  <div id="wishlist-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="wishlist-modal-title">
+    <div id="wishlist-modal-content" class="generic-dialog"></div>
+  </div>
+
+  <!-- Demo Inquiry Bag Modal -->
+  <div id="bag-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="bag-modal-title">
+    <div id="bag-modal-content" class="generic-dialog"></div>
+  </div>
+
+  <!-- Compare Modal -->
+  <div id="compare-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="compare-modal-title">
+    <div id="compare-modal-content" class="generic-dialog"></div>
+  </div>
+
+  <!-- Size Guide Modal -->
+  <div id="size-guide-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="sg-modal-title">
+    <div id="size-guide-content" class="generic-dialog"></div>
+  </div>
+
+  <!-- Lookbook Fullscreen Lightbox Modal -->
+  <div id="lookbook-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modal-caption">
+    <button type="button" id="modal-close" class="modal-close" aria-label="Close lookbook image">&times;</button>
+    <img id="modal-img" class="modal-img" src="images/hero.jpg" alt="VANTA lookbook expanded view">
+    <p id="modal-caption" class="modal-caption"></p>
+    <div class="modal-nav-row">
+      <button type="button" id="modal-prev" class="modal-nav-btn" aria-label="Previous look">&lsaquo;</button>
+      <span id="modal-counter" class="modal-counter">1 / 8</span>
+      <button type="button" id="modal-next" class="modal-nav-btn" aria-label="Next look">&rsaquo;</button>
+    </div>
+  </div>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

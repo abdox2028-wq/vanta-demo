@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abdox2028-wq.github.io/vanta-demo/sitemap.xml
